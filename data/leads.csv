@@ -1,0 +1,21 @@
+lead_id,company,contact,email,country,industry,company_size,annual_revenue,website_visits,email_opens,demo_requested,budget_confirmed,decision_maker,response_time_hours,prior_purchase,inbound
+1,Acme Corp,John Smith,j.smith@acme.com,Poland,SaaS,250,5000000,12,8,1,1,1,2,0,1
+2,Beta Ltd,Anna K,anna@beta.pl,Poland,Retail,15,400000,3,1,0,0,0,48,0,0
+3,Gamma GmbH,Klaus M,k.m@gamma.de,Germany,Manufacturing,800,25000000,18,12,1,1,1,1,1,1
+4,Delta SA,Pierre D,p.d@delta.fr,France,Finance,120,8000000,7,5,1,0,1,6,0,1
+5,Epsilon BV,Mark V,m.v@epsilon.nl,Netherlands,Logistics,45,1200000,4,2,0,0,0,72,0,0
+6,Zeta AS,Lars E,l.e@zeta.no,Norway,Energy,500,40000000,22,15,1,1,1,1,1,1
+7,Eta Oy,Mika V,m.v@eta.fi,Finland,Healthcare,90,3500000,9,6,1,1,0,12,0,1
+8,Theta AG,Hans B,h.b@theta.ch,Switzerland,Banking,1200,120000000,25,18,1,1,1,1,1,1
+9,Iota Sp,Pawel N,p.n@iota.pl,Poland,Education,30,600000,2,0,0,0,0,96,0,0
+10,Kappa LLC,Sarah J,s.j@kappa.com,USA,Technology,350,15000000,15,10,1,1,1,3,0,1
+11,Lambda KG,Felix S,f.s@lambda.de,Germany,Consulting,60,2000000,6,3,0,1,0,24,0,0
+12,Mu Corp,David L,d.l@mu.com,USA,E-commerce,180,9000000,11,7,1,0,1,8,1,1
+13,Nu AB,Erik L,e.l@nu.se,Sweden,Telecom,400,18000000,8,4,0,0,0,48,0,0
+14,Xi Ltd,Emma W,e.w@xi.co.uk,UK,Insurance,220,12000000,14,9,1,1,1,4,0,1
+15,Omicron SA,Carlos R,c.r@omicron.es,Spain,Real Estate,75,2800000,5,2,0,0,0,60,0,0
+16,Pi GmbH,Anna M,a.m@pi.de,Germany,Pharma,650,55000000,20,14,1,1,1,2,1,1
+17,Rho BV,Tom H,t.h@rho.nl,Netherlands,Media,40,900000,3,1,0,0,0,80,0,0
+18,Sigma AS,Ingrid B,i.b@sigma.no,Norway,Oil,1500,200000000,19,11,1,1,1,3,1,1
+19,Tau Oy,Jari K,j.k@tau.fi,Finland,Gaming,25,500000,4,2,0,0,0,72,0,0
+20,Upsilon Corp,Michael C,m.c@upsilon.com,USA,Automotive,900,75000000,16,10,1,1,1,5,0,1
